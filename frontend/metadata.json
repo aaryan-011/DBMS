@@ -1,0 +1,6 @@
+{
+  "name": "Cinevo - Luxury Cinema & Ticket Booking",
+  "description": "Minimalist movie ticket booking platform with real-time seat selection, instant frictionless payment, push notifications for new releases, and secure user profile dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
